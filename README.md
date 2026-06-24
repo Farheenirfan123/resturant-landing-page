@@ -1,16 +1,27 @@
-# React + Vite
+Braise - Premium Restaurant React Template
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Thank you for purchasing this premium fine-dining restaurant template! 
+Follow the simple steps below to set up and run the project locally.
 
-Currently, two official plugins are available:
+PREREQUISITES:
+Make sure you have Node.js installed on your system. If not, download it from https://nodejs.org/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+HOW TO RUN THE SOURCE CODE LOCALLY:
 
-## React Compiler
+1. Extract the project ZIP file to your desired folder.
+2. Open your terminal / command prompt and navigate to the project directory:
+   cd your-project-folder-name
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Install the required node modules:
+   npm install
 
-## Expanding the ESLint configuration
+4. Start the local development server:
+   npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. Open your browser and go to the local URL provided in the terminal (usually http://localhost:5173).
+
+PRODUCTION BUILD:
+The production-ready assets are already compiled and included in the "dist" folder. You can directly upload the contents of the "dist" folder to Vercel, Netlify, or any static hosting platform.
+
+For any custom edits, modify the React components inside the 'src/components' directory.
+
